@@ -512,7 +512,7 @@ The general Fisher scoring algorithm for solving the score equation follows
 the one-dimensional example above closely. The Newton algorithm is based on 
 the first order Taylor approximation of the score function,
 $$
-    \mathcal{U}(\beta) \approx U(\beta_m) + D_\beta \mathcal{U}(\beta_m)(\beta - \beta_m),
+    \mathcal{U}(\beta) \approx \mathcal{U}(\beta_m) + D_\beta \mathcal{U}(\beta_m)(\beta - \beta_m),
 $$
 and equating this approximation equal to zero gives the update 
 $$
